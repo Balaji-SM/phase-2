@@ -1,0 +1,82 @@
+.welcome{
+   position: top;
+   color: white;
+   justify-content: left;
+   margin-bottom: 40px;
+   
+
+}
+.form-container{
+   color: white;
+   text-align: center;
+   margin-left: 200px;
+   margin-bottom: 200px;
+  /* Apply full screen layout */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: Arial, sans-serif;
+  background-color: #0d001a; /* matches your background */
+}
+
+/* Container for centering */
+.form-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* full viewport height */
+  color: white;
+  background-color: #0d001a; /* same as body background */
+}
+
+.form-container h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.form-container input {
+  padding: 10px;
+  margin: 10px 0;
+  width: 250px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.form-container button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #222;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.form-container button:hover {
+  background-color: #333;
+}
+
+.form-container p {
+  margin-top: 15px;
+}
+
+.form-container a {
+  color: #6666ff;
+  text-decoration: none;
+}
+
+.form-container a:hover {
+  text-decoration: underline;
+}
+
+}
+.reg-container{
+   color: white;
+   text-align: center;
+   margin-left: 200px;
+   margin-bottom: 200px;
+}
